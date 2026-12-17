@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "davlink-redirect",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": false,
+  "kv_namespaces": [
+    {
+      "binding": "LINKS",
+      "id": "PASTE_KV_NAMESPACE_ID_HERE"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "go.davlink.space",
+      "custom_domain": true
+    }
+  ]
+}
